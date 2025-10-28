@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs><clipPath id="circle"><circle cx="256" cy="256" r="230"/></clipPath></defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <g clip-path="url(#circle)">
+    <rect width="100%" height="100%" fill="#FFFFFF"/>
+    <path d="M370 32l40 40-16 24 16 16-16 40 24 24-8 16 16 32-8 16-32 8-8 16 8 24-16 16-32-16-24 8-24 40-8 24-24 8-8 24-32 16-16-16-24 8-8 16H120l-16-24 16-16 16-32-16-32 8-32-16-24 8-24 24-16 16-32 16-24 8-32 32-16 48-8 24-16 48-8z" fill="#1C1C1C" opacity="0.95"/>
+    <path d="M110 370h190l-18-22 82 22-82 22 18-22H110z" fill="#E67E22"/>
+  </g>
+  <circle cx="256" cy="256" r="230" fill="none" stroke="#E67E22" stroke-width="12"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="36" fill="#1C1C1C" text-anchor="middle">
+    <text x="256" y="450">AFRIPRIM SOLUTIONS</text>
+  </g>
+</svg>

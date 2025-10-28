@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#FFFFFF" stroke="#E67E22" stroke-width="4"/>
+  <text x="32" y="39" text-anchor="middle" font-size="28" font-family="Helvetica, Arial, sans-serif" font-weight="800" fill="#1C1C1C">AP</text>
+</svg>
